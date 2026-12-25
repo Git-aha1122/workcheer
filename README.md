@@ -43,7 +43,7 @@
 ## 🚀 使用
 
 ### 方式一：直接运行
-从 [Releases](../../releases) 下载 `上班鼓励器.exe`，双击即可。
+从 [Releases](../../releases) 下载 `WorkCheer.exe`，双击即可。
 > Windows 可能提示"已保护你的电脑"（因为程序未做代码签名）：点「更多信息」→「仍要运行」。这是 SmartScreen 对所有无签名小程序的统一行为，不是病毒。
 
 ### 方式二：自己构建（无需安装任何 SDK）
@@ -100,7 +100,7 @@ HKCU\Software\Microsoft\Windows\CurrentVersion\Run\ WorkCheerApp
 └── src/
     ├── Program.cs     入口 + 全局异常兜底 + 单实例互斥
     ├── Main.cs        主窗体：右侧贴边、伸缩、托盘、三页签
-    ├── Enc.cs         鼓励分区 + 确诊签 + 夸夸 + 班味 + 摸鱼余额
+    ├── Enc.cs         鼓励分区 + 今日人设签 + 夸夸 + 班味 + 摸鱼余额
     ├── Tasks.cs       事务分区 + 复盘弹窗 + 汇总导出
     ├── Make.cs        创造分区 + 素材簇 + 提醒弹窗
     ├── CfgForm.cs     设置窗 + 开机自启
