@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "上班鼓励器",
+  "version": "1.2.2",
+  "description": "右上角实时显示今日收入（0.1秒跳动）、下班倒计时、下一节日倒计时，每满1小时提醒抽支烟。",
+  "permissions": ["storage", "notifications", "scripting", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": {
+    "default_title": "上班鼓励器",
+    "default_popup": "popup.html",
+    "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["engine.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
