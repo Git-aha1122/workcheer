@@ -1,0 +1,12 @@
+# 构建产物
+*.exe
+*.pdb
+*.cache
+
+# 运行时数据（含个人事务与心得，绝不上库）
+data/
+_buildtmp/
+*.log
+
+# 生成的文档
+exports/
